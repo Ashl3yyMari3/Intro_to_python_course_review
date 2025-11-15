@@ -1,6 +1,6 @@
 numbers = [] #empty list
 while True: #infinite loop
-    number = (input("Enter a number or type 'stop': ")) #ask user for input and store it in number variable
+    number = (input("Enter a number or type 'stop': ")) #ask user for input and store it in a number variable
     if number == "stop": #if the user enters 'stop'
         break #break out of the loop
     try: #try to convert the input to an integer
